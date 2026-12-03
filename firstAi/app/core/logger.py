@@ -54,7 +54,6 @@ def init_logger():
     """
     # 1. 移除loguru默认的控制台输出
     logger.remove()
-
     # 2. 配置控制台输出（若.env开启）
     if LOG_CONSOLE_ENABLE:
         logger.add(
